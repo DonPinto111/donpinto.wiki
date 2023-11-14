@@ -1,0 +1,10 @@
+**APPLE**
+![1685279753620-removebg-preview](https://github.com/DonPinto111/donpinto/assets/150774537/a3e5e4fa-70d7-437e-b332-942bc9c05de2)
+[Apple.](http://donpinto.ezyro.com/apple/)
+
+Apple Inc. is a multinational American technology business with its main office in Cupertino, California. According to revenue, Apple will be the top 10 mobile company in the world in 2022 with US$394.3 billion in sales. According to market capitalization, Apple is the largest corporation in the world as of March 2023. Apple is the second-biggest mobile phone manufacturer in the world as of June 2022, the fourth-largest personal computer vendor by unit sales, and the largest manufacturing corporation by revenue. Along with Amazon, Microsoft, Meta Platforms and Alphabet ,considered as one of the big five American technology companies.
+
+Steve Jobs (1955-2011), and Ronald Wayne formed Apple as Apple Computer Company on April 1, 1976, to create and market Wozniak's Apple I personal computer. In 1977, Jobs and Wozniak incorporated it as Apple Computer, Inc. The Apple II, the company's second computer, one of the first microcomputers mass-produced and a popular seller. In 1980, Apple went public to immediate financial success. The business created computers with cutting-edge graphical user interfaces, such as the original Macintosh, unveiled in 1984 in the celebrated commercial "1984". By 1985, the company was experiencing issues due to the high cost of its products and power disputes among executives.
+
+The Macintosh, the first personal computer offered without a programming language when introduced by Apple in 1984. The $1.5 million Ridley Scott-directed television commercial "1984", which aired on January 22, 1984, during the third quarter of Super Bowl XVIII, served as a marker for the film's launch. Now seen as a turning point in Apple's success, and CNN and TV Guide both praised it as a "masterpiece" and one of the finest TV commercials ever.
+Click here to know more about Apple.
